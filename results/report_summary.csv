@@ -1,0 +1,10 @@
+Metric,Value
+Total images,10422.0
+Final V3 epochs,15.0
+Latent dimension,256.0
+Final V3 MSE,0.0015103744180375116
+Final V3 SSIM,0.7729565574189016
+Isolation Forest trees,500.0
+Final novelty threshold,0.022913
+Flagged candidates,115.0
+Flagged percentage,1.103
